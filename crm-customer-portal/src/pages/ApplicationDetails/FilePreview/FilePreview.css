@@ -1,0 +1,106 @@
+/* File Preview Modal Styles */
+/* .modal-overlay and shared keyframes live in DocumentChecklist.css */
+
+/* Ensure preview always sits above other modals (upload, multi-view) */
+.file-preview-modal-overlay {
+    z-index: 1100;
+}
+
+.file-preview-modal {
+    background: white;
+    width: 800px;
+    height: 85vh;
+    max-width: 90vw;
+    border-radius: var(--r-lg);
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-xl);
+    animation: scaleIn 0.2s ease-out;
+    overflow: hidden;
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--sp-4) var(--sp-6);
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-subtle);
+}
+
+.preview-title {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    font-weight: 600;
+    color: var(--text-primary);
+    font-size: var(--fs-lg);
+}
+
+.preview-actions {
+    display: flex;
+    gap: var(--sp-2);
+    align-items: center;
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    background: white;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.action-btn:hover {
+    background: var(--brand-light);
+    color: var(--brand);
+    border-color: var(--brand);
+}
+
+.action-btn.close:hover {
+    color: var(--red-dot);
+    border-color: var(--red-dot);
+    background: var(--red-bg);
+}
+
+.preview-content {
+    flex: 1;
+    background: var(--bg-subtle);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.preview-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.preview-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.preview-placeholder {
+    text-align: center;
+    color: var(--text-tertiary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-4);
+}
+
+.preview-placeholder p {
+    font-size: var(--fs-lg);
+    font-weight: 500;
+}

@@ -1,0 +1,100 @@
+/* ===========================
+   Application Details
+   =========================== */
+
+/* Page wrapper — no extra styles needed, just a namespace */
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-2);
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    font-weight: 500;
+    padding: var(--sp-2) var(--sp-3);
+    margin-left: calc(var(--sp-3) * -1);
+    margin-bottom: var(--sp-6);
+    border-radius: var(--r-md);
+    transition: color 0.15s, background 0.15s;
+}
+
+.back-link:hover {
+    color: var(--text-primary);
+    background: var(--bg-card);
+}
+
+/* ── Detail Card ── */
+.detail-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-xl);
+    padding: var(--sp-6);
+    margin-bottom: var(--sp-6);
+}
+
+.detail-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--sp-4);
+    padding-bottom: var(--sp-5);
+    border-bottom: 1px solid var(--border-light);
+    margin-bottom: var(--sp-5);
+    flex-wrap: wrap;
+}
+
+.detail-header h2 {
+    font-size: var(--fs-xl);
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: -0.01em;
+}
+
+.detail-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+    gap: var(--sp-6);
+}
+
+.detail-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-info-label {
+    font-size: var(--fs-xs);
+    color: var(--text-tertiary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.detail-info-value {
+    font-size: var(--fs-base);
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.detail-info-value.amount {
+    color: var(--brand);
+    font-size: var(--fs-lg);
+}
+
+/* ── Documents Section ── */
+.documents-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--r-xl);
+    padding: var(--sp-6);
+}
+
+.section-header {
+    margin-bottom: var(--sp-5);
+}
+
+.section-header h3 {
+    font-size: var(--fs-lg);
+    font-weight: 600;
+    color: var(--text-primary);
+}

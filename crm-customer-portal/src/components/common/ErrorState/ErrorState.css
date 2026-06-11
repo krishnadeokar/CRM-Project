@@ -1,0 +1,13 @@
+.error-state-image {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: var(--sp-2, 0.5rem);
+}
+
+.error-state-heading {
+    font-size: var(--fs-lg, 1.125rem);
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--sp-2, 0.5rem);
+}

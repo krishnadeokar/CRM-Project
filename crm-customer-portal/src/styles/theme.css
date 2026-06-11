@@ -1,0 +1,71 @@
+/* ====================================================
+   Theme Configuration
+   Update the primary / secondary colors here to change
+   the look and feel of the entire portal.
+   
+   Current: Indigo primary + Teal secondary
+   ==================================================== */
+
+:root {
+    /* ── Primary (brand) ── */
+    --brand: #4f46e5;
+    /* buttons, links, active states  */
+    --brand-hover: #4338ca;
+    /* hover state                    */
+    --brand-light: #eef2ff;
+    /* light backgrounds, badges      */
+    --brand-muted: #818cf8;
+    /* secondary accents, borders     */
+
+    /* ── Secondary (accent) ── */
+    --secondary: #0d9488;
+    /* secondary buttons, highlights  */
+    --secondary-hover: #0f766e;
+    /* hover state                    */
+    --secondary-light: #f0fdfa;
+    /* light backgrounds              */
+    --secondary-muted: #5eead4;
+    /* subtle accents                 */
+
+    /* ── Neutrals ── */
+    --bg: #f9fafb;
+    /* page background                */
+    --bg-card: #ffffff;
+    /* card / panel background        */
+    --bg-elevated: #ffffff;
+    /* modals, dropdowns              */
+    --bg-subtle: #f3f4f6;
+    /* table headers, hover rows      */
+    --bg-muted: #f9fafb;
+    /* disabled, empty states         */
+
+    --border: #e5e7eb;
+    /* default borders                */
+    --border-light: #f3f4f6;
+    /* subtle dividers                */
+    --border-focus: var(--brand);
+    /* input focus ring              */
+
+    --text-primary: #111827;
+    /* headings, body text            */
+    --text-secondary: #6b7280;
+    /* captions, labels               */
+    --text-tertiary: #9ca3af;
+    /* placeholders, hints            */
+    --text-inverse: #ffffff;
+    /* text on brand backgrounds      */
+
+    /* ── Status colors ── */
+    --green-bg: #f0fdf4;
+    --green-text: #166534;
+    --green-dot: #22c55e;
+    --yellow-bg: #fefce8;
+    --yellow-text: #854d0e;
+    --yellow-dot: #eab308;
+    --blue-bg: #eff6ff;
+    --blue-text: #1e40af;
+    --blue-dot: #3b82f6;
+    --red-bg: #fef2f2;
+    --red-text: #991b1b;
+    --red-dot: #ef4444;
+}
